@@ -1,0 +1,10 @@
+fastapi
+httpx
+mcp
+openai
+dotenv
+fastmcp
+pydantic
+requests
+cursor
+agent
